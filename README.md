@@ -19,7 +19,7 @@ This MOD was created by Doubao AI Agent, has been revised 36 times or more, and 
 Here are some screenshots
 <img width="1920" height="1080" alt="2026-11-30_20 48 22" src="https://github.com/user-attachments/assets/3f4fe0ea-1e5c-434e-ae1a-0c8cb5f844a7" />
 <img width="1920" height="1080" alt="2026-11-30_20 48 45" src="https://github.com/user-attachments/assets/de449156-557f-4456-ac3c-0bb321847c12" />
-[README.md](https://github.com/user-attachments/files/35619368/README.md)
+
 以下是AI写的
 
 The following was written by AI
@@ -36,7 +36,6 @@ The following was written by AI
 - 轿厢、门、井道、平层全部还是 MTR 原版；本模组只加内壁操作盘 + 接管选层，**不需要替换 MTR 的 jar**
 - 可选：云竹交通拓展（YTE，modid `yte`）——装了就让三个门键直通它的门控，不装也能用（见第 2 节）
 
-![操作盘](轿厢操作盘.png)
 
 ---
 
@@ -188,8 +187,6 @@ The following was written by AI
 - **1.11.1**：删掉 1.1.0 留下的贴墙方块（废案），模组现在只保留「面板调校器」一个物品；贴墙位置增加**正面（对着门的墙）**选项；修「关门快关上时按长开门门会抽搐」——长开门原来有两套逻辑同时推倒计时，而且 YTE 的开门预测时间线还在反方向拽，现在只留一个驱动者、按下长开门先撤掉旧时间线，并用服务端倒计时平滑反向
 - **1.11.0**：新增「面板调校器」物品——右键开设置界面调大小 / 上下 / 前后 / 离墙 cm / 贴哪侧墙，按电梯分别保存，Shift 右键恢复默认
 
-> （注：部分内容由豆包 AI 生成）
->
 > English
 >
 > MTR Car Operating Panel · mtr_floor_panel 1.11.7
@@ -205,7 +202,6 @@ The car, doors, shaft, and leveling are all still vanilla MTR; this mod only add
 
 Optional: Yunzhu Transit Expansion (YTE, modid yte) — if installed, the three door buttons directly use its door control; it also works without it (see Section 2)
 
-https://xn--2qqy7hz8s65qqf2a.png/
 
 1. Operating Panel
 Position: default +X side wall (right wall), near the door end; the panel face is 20 cm from the side wall, and the bottom of the panel is 0.78 blocks above the ground; all four items can be changed with the tuner, and it can also be mounted on the left wall or the front (the wall facing the door)
