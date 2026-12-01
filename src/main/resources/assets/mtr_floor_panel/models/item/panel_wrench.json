@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "mtr_floor_panel:item/panel_wrench"
+  }
+}
