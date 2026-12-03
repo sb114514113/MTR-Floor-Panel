@@ -10,7 +10,7 @@ Now you can use elevators/maintain elevators just like in the real world
 
 本MOD是sb114514113提出想法，由豆包AI Agents写代码制作的，于2026/11/29开始制作，迭代40多次，项目代码遵循MIT
 
-This MOD is an idea proposed by sb114514113, coded and created by Doubao AI Agents. It started production on 2026/11/29, has gone through more than 40 iterations, and the project code follows the MIT license
+This MOD was proposed by sb114514113 and coded by Doubao AI Agents. Development began on 2026/11/29 and went through more than 40 iterations. Project code follows the MIT license
 
 以下是游戏部分截图
 
