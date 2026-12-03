@@ -8,9 +8,9 @@ This MOD is designed to solve the hassle of having to press the Z key to select 
 
 Now you can use elevators/maintain elevators just like in the real world
 
-本MOD是由豆包AI Agents制作的，与2026/11/29开始制作，修改40多次
+本MOD是由豆包AI Agents制作的，与2026/11/29开始制作，修改40多次，项目代码遵循MIT
 
-This MOD was created by Doubao AI Agents, started on 2026/11/29, and has been modified more than 40 times
+This MOD was created by Doubao AI Agents, started on 2026/11/29, and has been modified more than 40 times, The project code follows MIT
 
 以下是游戏部分截图
 
