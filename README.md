@@ -1,3 +1,27 @@
+# MTR Floor Panel · 电梯楼层面板
+
+本MOD是为了解决MTR电梯选择楼层需要按下Z键选择的麻烦
+
+This MOD is designed to solve the hassle of having to press the Z key to select a floor in MTR elevators
+
+现在可以像现实世界一样使用电梯/维护电梯了
+
+Now you can use elevators/maintain elevators just like in the real world
+
+本MOD是由豆包AI Agents制作的，与2026/11/29开始制作，修改40多次
+
+This MOD was created by Doubao AI Agents, started on 2026/11/29, and has been modified more than 40 times
+
+以下是游戏部分截图
+
+The following are some screenshots of the game
+<img width="1920" height="1080" alt="2026-12-03_22 11 10" src="https://github.com/user-attachments/assets/d1b83357-600d-4c67-bc09-fcc3b7aba6e4" />
+<img width="1920" height="1080" alt="2026-12-03_22 12 05" src="https://github.com/user-attachments/assets/c1bd8654-3738-413c-b0ee-db42a4740a99" />
+<img width="1920" height="1080" alt="2026-12-03_22 12 25" src="https://github.com/user-attachments/assets/3583cfa3-47ff-454f-9002-b04e60ed5349" />
+以下是AI写的README
+
+The following is a README written by AI
+
 # mtr_floor_panel · 电梯楼层面板 / Elevator Floor Panel
 
 > **本 README 由 AI 撰写**（Doubao / 豆包 AI 助手）。代码同样由 AI 与用户多轮协作迭代产出，实机验收以用户测试为准。
@@ -140,3 +164,5 @@ gradle build      # output: build/libs/mtr_floor_panel-<ver>.jar
 ---
 
 *README written by AI · README 由 AI 撰写 · 2026-12*
+
+> （注：部分内容由豆包 AI 生成）
