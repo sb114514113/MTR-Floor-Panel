@@ -1,0 +1,8 @@
+{
+  "variants": {
+    "facing=north": { "model": "mtr_floor_panel:block/machine_room" },
+    "facing=east":  { "model": "mtr_floor_panel:block/machine_room", "y": 90 },
+    "facing=south": { "model": "mtr_floor_panel:block/machine_room", "y": 180 },
+    "facing=west":  { "model": "mtr_floor_panel:block/machine_room", "y": 270 }
+  }
+}

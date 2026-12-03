@@ -1,0 +1,9 @@
+{
+  "parent": "minecraft:block/orientable",
+  "textures": {
+    "front": "mtr_floor_panel:block/machine_room_front",
+    "side": "mtr_floor_panel:block/machine_room_side",
+    "top": "mtr_floor_panel:block/machine_room_top",
+    "particle": "mtr_floor_panel:block/machine_room_front"
+  }
+}
